@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hamburger Menu</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f4f4;
+    }
+
+    /* Navbar */
+    nav {
+      background: #111;
+      color: #fff;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    /* Hamburger icon */
+    .menu-toggle {
+      font-size: 28px;
+      cursor: pointer;
+      display: none;
+    }
+
+    /* Menu links */
+    ul {
+      list-style: none;
+      display: flex;
+    }
+
+    ul li a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 15px;
+      display: block;
+    }
+
+    ul li a:hover {
+      background: #444;
+      border-radius: 4px;
+    }
+
+    /* Mobile view */
+    @media (max-width: 768px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      ul {
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background: #111;
+        flex-direction: column;
+        display: none;
+      }
+
+      ul.show {
+        display: block;
+      }
+
+      ul li {
+        text-align: center;
+      }
+    }
+
+    /* Page content */
+    .content {
+      padding: 30px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">PRE ORDER</div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    <ul id="menu">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="content">
+    <h1>Welcome 👋</h1><br>
+    <p>PRE ORDER WITH ASSURANCE.</p>
+  </div>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("menu").classList.toggle("show");
+    }
+  </script>
+
+</bod
+</html>
+
